@@ -1,0 +1,22 @@
+{
+  "name": "cypressproject_onlinetraining",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "test:headed": "cypress run --headed",
+    "test:chrome": "cypress run --browser chrome",
+    "test:firefox": "cypress run --browser firefox",
+    "test:swagLabLogin": "npx cypress run --spec cypress/e2e/test_swagLab_Login.cy.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "cypress": "^15.3.0"
+  },
+  "dependencies": {
+    "@cypress/xpath": "^2.0.3"
+  }
+}
